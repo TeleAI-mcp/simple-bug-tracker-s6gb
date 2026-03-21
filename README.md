@@ -1,2 +1,3 @@
-# simple-bug-tracker-s6gb
-Automated issue comment bot repository
+# Simple Bug Tracker S6Gb
+
+Automated issue comment bot repository.
